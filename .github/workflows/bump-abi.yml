@@ -57,14 +57,14 @@ jobs:
           echo "package=$PKG" >> "$GITHUB_OUTPUT"
           echo "version=$VER" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           ref: ${{ steps.ref.outputs.branch }}
           token: ${{ secrets.HASHPOWER_MCP_DISPATCH_TOKEN || secrets.GITHUB_TOKEN }}
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
 
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: pnpm
@@ -90,7 +90,7 @@ jobs:
           done
           pnpm check && pnpm test
 
-      - uses: peter-evans/create-pull-request@v7
+      - uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.HASHPOWER_MCP_DISPATCH_TOKEN || secrets.GITHUB_TOKEN }}
           commit-message: "chore: bump @hashpower/*-abi (${{ steps.ref.outputs.package }}@${{ steps.ref.outputs.version }})"

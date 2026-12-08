@@ -50,7 +50,7 @@ Same image, `HASHPOWER_ENV` flipped by the deploy workflow. `initialize.serverIn
 }
 ```
 
-Until the first npm publish, `npx -y github:Lumerin-protocol/hashpower-mcp#dev` works the same way.
+Until the first npm publish, `npx -y github:hashpower-io/hashpower-mcp#dev` works the same way.
 
 Optional env:
 

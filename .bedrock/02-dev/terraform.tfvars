@@ -33,7 +33,7 @@ default_tags = {
   CostCenter      = null
   Compliance      = null
   Classification  = null
-  Repository      = "https://github.com/Lumerin-protocol/hashpower-mcp.git//bedrock/02-dev"
+  Repository      = "https://github.com/hashpower-io/hashpower-mcp.git//bedrock/02-dev"
   ManagedBy       = "Terraform"
 }
 
