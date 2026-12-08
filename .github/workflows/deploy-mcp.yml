@@ -52,7 +52,7 @@ permissions:
 
 env:
   GHCR_REGISTRY: ghcr.io
-  GHCR_IMAGE: ghcr.io/lumerin-protocol/hashpower-mcp
+  GHCR_IMAGE: ghcr.io/hashpower-io/hashpower-mcp
 
 jobs:
   build:
@@ -74,7 +74,7 @@ jobs:
       abi_tag: ${{ steps.abi.outputs.tag }}
       abi_versions: ${{ steps.abi.outputs.versions }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Resolve environment
         id: meta
@@ -347,7 +347,7 @@ jobs:
     if: always() && github.event_name != 'pull_request'
     steps:
       - name: Checkout (for composite action)
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           fetch-depth: 2
 
