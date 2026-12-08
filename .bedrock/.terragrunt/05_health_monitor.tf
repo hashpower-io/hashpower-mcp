@@ -10,7 +10,8 @@ locals {
   hashpower_mcp_expected_env  = local.is_lmn ? "mainnet" : "testnet"
   hashpower_mcp_expected_net  = local.is_lmn ? "base" : "base-sepolia"
   hashpower_mcp_expected_name = local.is_lmn ? "hashpower" : "dev-hashpower"
-  hashpower_mcp_alerts_topic  = var.account_lifecycle == "dev" ? "titanio-dev-dev-alerts" : "titanio-lmn-devops-alerts"
+  # foundation-core operational-alerting (lookup by name).
+  hashpower_mcp_alerts_topic = var.account_lifecycle == "dev" ? "titanio-dev-hpdx-alerts" : "titanio-lmn-hpdx-page"
   hashpower_mcp_eval_periods  = 3
   hashpower_mcp_check_seconds = 300
 }
