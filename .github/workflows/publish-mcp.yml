@@ -113,7 +113,7 @@ jobs:
           curl -sf -X POST \
             -H "Authorization: Bearer $DISPATCH_TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            https://api.github.com/repos/Lumerin-protocol/hashpower-io/dispatches \
+            https://api.github.com/repos/hashpower-io/hashpower-io/dispatches \
             -d "{\"event_type\":\"abi-published\",\"client_payload\":{\"package\":\"@hashpower/mcp\",\"version\":\"${{ steps.bump.outputs.version }}\",\"source_ref\":\"${{ github.ref_name }}\"}}"
           echo "Dispatched site rebuild to hashpower-io"
 
