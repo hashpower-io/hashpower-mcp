@@ -47,4 +47,4 @@ Then:
 
 OIDC: this repo uses GitHub immutable subjects (`org@id/repo@id`). The IAM trust policy allows both that form and the name-only form.
 
-Cross-repo cutover: [hashprice-oracle `.ai-docs/dev-main-promotion-runbook.md`](https://github.com/Lumerin-protocol/hashprice-oracle/blob/dev/.ai-docs/dev-main-promotion-runbook.md).
+Cross-repo cutover: [hashprice-oracle `.ai-docs/dev-main-promotion-runbook.md`](https://github.com/hashpower-io/hashprice-oracle/blob/dev/.ai-docs/dev-main-promotion-runbook.md).
